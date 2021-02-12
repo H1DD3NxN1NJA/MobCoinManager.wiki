@@ -30,3 +30,7 @@
 ## Other Permissions [(top)](https://github.com/H1DD3NxN1NJA/MobCoinManager/wiki/Commands-&-Permissions)
 | Permission | Description |
 | :--------- | :---------- |
+| mobcoinmanager.mobcoin.shift | Permission to shift + right click a stack of mob coins to claim all of them at once. |
+| mobcoinmanager.mobcoins.all | Players with this permission can execute all mob coin commands. |
+| mobcoinmanager.mobadmin.all | Players with this permission can execute all mob admin commands. |
+| mobcoinmanager.* | Players with this permission will have access to all commands and permissions. |
