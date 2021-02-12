@@ -1,16 +1,15 @@
 # Mob Coin Manager
 
 ## Sections
+[Information](https://github.com/H1DD3NxN1NJA/MobCoinManager/wiki/Commands-&-Permissions#information-top)
 
 ## Information [(top)](https://github.com/H1DD3NxN1NJA/MobCoinManager/wiki/Commands-&-Permissions)
-
 * Arguments surrounded with <> are required.
 * Arguments such as <player<player>> must be replaced with a players name.
 * Arguments such as <amount<amount>> must be replaced with a number.
 * Arguments such as <category<category>> must be replaced with a mob pouch category.
 
 ## Commands and Permissions [(top)](https://github.com/H1DD3NxN1NJA/MobCoinManager/wiki/Commands-&-Permissions)
-
 | Command | Permission | Description |
 | :------ | :--------- | :---------- |
 | Mobcoins | No Permission | Main command for the plugin MobCoinManager that shows the author and version of the plugin. |
