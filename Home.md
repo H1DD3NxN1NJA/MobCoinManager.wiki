@@ -1,1 +1,1 @@
-Welcome to the MobCoinManager wiki!
+Main github repository for my new plugin MobCoinManager. Plugin is still in development. 
