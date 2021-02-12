@@ -20,7 +20,7 @@
 | Mobcoins shop | mobcoinmanager.shop | Open the mob coin shop. |
 | Mobadmin reload | mobcoinmanager.admin.reload | Reloads the configuration files. |
 | Mobadmin give \<player> \<amount> | mobcoinmanager.admin.give | Add mob coins to a players account. |
-| Mobadmin set \<set> \<amount> | mobcoinmanager.admin.set | Set a players mob coin balance to a specific amount. |
+| Mobadmin set \<player> \<amount> | mobcoinmanager.admin.set | Set a players mob coin balance to a specific amount. |
 | Mobadmin reset <player> | mobcoinmanager.admin.reset | Reset a players mob coin balance to zero. |
 | Mobadmin remove \<player> \<amount> | mobcoinmanager.admin.remove | Remove mob coins from a players account. |
 | Mobcoins pouch \<player> \<category> \<amount> | mobcoinmanager.admin.pouch | Give a player mob coin pouches. |
