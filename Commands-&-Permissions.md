@@ -1,9 +1,9 @@
 # Mob Coin Manager
 
 ## Sections
-[Information](https://github.com/H1DD3NxN1NJA/MobCoinManager/wiki/Commands-&-Permissions#information-top)
-[Commands & Permissions](https://github.com/H1DD3NxN1NJA/MobCoinManager/wiki/Commands-&-Permissions#commands-and-permissions-top)
-[Other Permissions](https://github.com/H1DD3NxN1NJA/MobCoinManager/wiki/Commands-&-Permissions#other-permissions-top)
+* [Information](https://github.com/H1DD3NxN1NJA/MobCoinManager/wiki/Commands-&-Permissions#information-top)
+* [Commands & Permissions](https://github.com/H1DD3NxN1NJA/MobCoinManager/wiki/Commands-&-Permissions#commands-and-permissions-top)
+* [Other Permissions](https://github.com/H1DD3NxN1NJA/MobCoinManager/wiki/Commands-&-Permissions#other-permissions-top)
 
 ## Information [(top)](https://github.com/H1DD3NxN1NJA/MobCoinManager/wiki/Commands-&-Permissions)
 * Arguments surrounded with <> are required.
