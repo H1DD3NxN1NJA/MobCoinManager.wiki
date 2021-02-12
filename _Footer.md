@@ -1,0 +1,1 @@
+MobCoinManager © 2021
