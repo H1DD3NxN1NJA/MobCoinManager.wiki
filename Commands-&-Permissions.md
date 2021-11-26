@@ -15,7 +15,7 @@
 | Command | Permission | Description |
 | :------ | :--------- | :---------- |
 | Mobcoins | No Permission | Main command for the plugin MobCoinManager that shows the author and version of the plugin. |
-| Mobadmin | No Permission | Main admin command for MobCoinManager. |
+| Mobadmin | mobcoinmanager.admin | Main admin command for MobCoinManager. |
 | Mobcoins balance | mobcoinmanager.balance | View your mob coin balance. |
 | Mobcoins view <player<player>> | mobcoinmanager.view | View other players mob coins. |
 | Mobcoins withdraw <amount<amount>> | mobcoinmanager.withdraw | Withdraw mob coins from your account. |
